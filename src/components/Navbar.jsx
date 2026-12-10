@@ -155,12 +155,16 @@ function Navbar() {
 
         <div className="hidden md:flex md:space-x-6 md:items-center">
           {location.pathname === "/" ? MainPageMenu(setIsOpen) : OtherPageMenu(setIsOpen)}
+          <a 
+            href={'https://cvent.me/EAlPRv'}
+            target="_blank">
           <span
             className="px-6 py-3 text-sm text-center rounded-full bg-blue-900/60 border-2 border-blue-400/50 text-white/80 font-semibold cursor-default whitespace-nowrap"
             title="Registration will open closer to the event"
           >
-            Registration — Coming Soon
+            Registration
           </span>
+          </a>
           <a
             href={'https://www.linkedin.com/company/ozse2026/'}
             target="_blank"

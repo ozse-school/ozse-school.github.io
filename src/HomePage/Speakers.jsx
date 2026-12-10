@@ -1,17 +1,40 @@
+import SpeakerCard from "../components/SpeakerCard.jsx";
 import React from "react";
 import { Link } from "react-router-dom";
 
 // Placeholder speakers for the 2027 edition.
 // Add confirmed speakers here as they are announced (see the 2026 archive
 // component `src/Archive2026/ArchiveSpeakers.jsx` for the full data format).
+// const speakers = [
+//   {
+//     name: "Speaker to be announced !!!",
+//     position: "Keynote Speaker",
+//     organization: "OzSE 2027",
+//     placeholder: true,
+//   },
+// ];
+
 const speakers = [
   {
-    name: "Speaker to be announced",
+    topic: "",
+    name: "Dr. Paddy Krishnan",
     position: "Keynote Speaker",
-    organization: "OzSE 2027",
-    placeholder: true,
+    group: "",
+    organization: "OzSE 2027", 
+    profileImage: "/speaker/PK.jpeg", 
   },
+  // {
+  //       topic: "",
+  //       name: "Dr. Joey (Joselito) Chua",
+  //       position: "Head of AI Engineering & Operations",
+  //       group: "",
+  //       organization: "Transurban",
+  //       profileImage: "/speaker/joey.jpeg",
+  //   },
 ];
+
+
+
 
 function SpeakerPlaceholderCard({ speaker }) {
   return (
@@ -52,9 +75,18 @@ const SpeakersSection = ({ id }) => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10 max-w-5xl mx-auto">
-          {speakers.map((speaker, index) => (
+          {/* {speakers.map((speaker, index) => (
             <SpeakerPlaceholderCard key={index} speaker={speaker} />
-          ))}
+          ))} */}
+          {speakers.map((speaker, index) => (
+                        <div
+                            key={index}
+                            className="animate-fade-in"
+                            style={{ animationDelay: `${index * 150}ms` }}
+                        >
+                            <SpeakerCard speaker={speaker} />
+                        </div>
+                    ))}
         </div>
 
         <p className="text-center text-sm text-gray-500 mt-10">

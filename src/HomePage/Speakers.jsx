@@ -15,12 +15,20 @@ import { Link } from "react-router-dom";
 // ];
 
 const speakers = [
+    {
+    topic: "",
+    name: "Prof Walid Maalej",
+    position: "Professor of Informatics",
+    group: "[Keynote Speaker]",
+    organization: "University of Hamburg", 
+    profileImage: "/speaker/maalej.jpg", 
+  },
   {
     topic: "",
     name: "Dr. Paddy Krishnan",
-    position: "Keynote Speaker",
-    group: "",
-    organization: "OzSE 2027", 
+    position: "Research Director",
+    group: "[Keynote Speaker]",
+    organization: "Oracle Labs", 
     profileImage: "/speaker/PK.jpeg", 
   },
   // {

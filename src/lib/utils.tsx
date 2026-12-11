@@ -36,6 +36,7 @@ export function getOrganizationLogo(organization: string): string | null {
         "rmit": "/speaker_oc_logo/rmit.png",
         "university of melbourne": "/speaker_oc_logo/university-of-melbourne.png",
         "the university of melbourne": "/speaker_oc_logo/university-of-melbourne.png",
+         "university of hamburg": "/speaker_oc_logo/university-of-hamburg.png",
     };
     
     // Check for exact matches first
